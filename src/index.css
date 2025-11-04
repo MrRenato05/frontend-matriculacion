@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* helpers */
+.container { @apply max-w-6xl mx-auto px-4; }
+.header { @apply bg-white/80 dark:bg-neutral-800/80 backdrop-blur rounded-2xl shadow-md border border-emerald-200 dark:border-neutral-700 p-6; }
+.card { @apply rounded-2xl bg-white/85 dark:bg-neutral-800/70 backdrop-blur border border-emerald-100 dark:border-neutral-700 p-6 shadow-lg hover:shadow-xl transition; }
+.btn { @apply rounded-2xl px-4 py-2 font-semibold transition active:scale-[0.98]; }
+.btn-primary { @apply bg-gradient-to-r from-emerald-700 to-emerald-600 text-white shadow-md hover:shadow-lg hover:brightness-105; }
+.btn-ghost { @apply border border-emerald-200 dark:border-neutral-700 hover:bg-emerald-50 dark:hover:bg-neutral-700; }
+.input { @apply mt-1 w-full rounded-xl border border-emerald-200 dark:border-neutral-700 bg-emerald-50 dark:bg-neutral-800 text-neutral-900 dark:text-neutral-100 px-3 py-2 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-200 dark:focus:ring-emerald-800 transition; }
+.select { @apply mt-1 w-full rounded-xl border border-emerald-200 dark:border-neutral-700 bg-emerald-50 dark:bg-neutral-800 text-neutral-900 dark:text-neutral-100 px-3 py-2 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-200 dark:focus:ring-emerald-800 transition; }
+.badge { @apply rounded-full bg-emerald-100 dark:bg-neutral-700 px-3 py-1 text-sm; }
+.title-center { @apply text-center; }
+.subtitle { @apply text-neutral-600 dark:text-neutral-300; }
